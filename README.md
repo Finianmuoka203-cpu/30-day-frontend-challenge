@@ -1,6 +1,6 @@
-# Day-01
+# Day-02
 
 A Pen created on CodePen.
 
-Original URL: [https://codepen.io/editor/Finianmuoka203-cpu/pen/01a27509-6267-7d75-ab26-b492685cd94e](https://codepen.io/editor/Finianmuoka203-cpu/pen/01a27509-6267-7d75-ab26-b492685cd94e).
+Original URL: [https://codepen.io/editor/Finianmuoka203-cpu/pen/01a1eacb-7446-7e9b-99f9-fea3884c6bb1](https://codepen.io/editor/Finianmuoka203-cpu/pen/01a1eacb-7446-7e9b-99f9-fea3884c6bb1).
 
