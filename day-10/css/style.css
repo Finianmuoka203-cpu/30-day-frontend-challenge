@@ -1,3 +1,12 @@
 body {
   Background-color: #f4f7fb;
 }
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+video {
+  max-width: 100%;
+  height: auto;
