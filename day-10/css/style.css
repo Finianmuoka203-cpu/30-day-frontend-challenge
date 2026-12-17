@@ -14,3 +14,7 @@ video {
   h1 {
     color: #0b2a6b;
   }
+
+  p {
+    line-height: 1.6;
+  }
