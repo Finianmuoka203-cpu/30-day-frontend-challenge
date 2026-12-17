@@ -10,3 +10,7 @@ img {
 video {
   max-width: 100%;
   height: auto;
+
+  h1 {
+    color: #0b2a6b;
+  }
