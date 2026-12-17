@@ -10,6 +10,7 @@ img {
 video {
   max-width: 100%;
   height: auto;
+}
 
   h1 {
     color: #0b2a6b;
@@ -21,11 +22,13 @@ video {
 
   a {
     color: #0b2a6b
+  }
 
     .card {
     background-color: white;
     padding: 16px;
     border-radius: 8px;
+    }
 
 #main-title {
 text-transform: uppercase;
