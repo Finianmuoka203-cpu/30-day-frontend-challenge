@@ -21,3 +21,8 @@ video {
 
   a {
     color: #0b2a6b
+
+    .card {
+    background-color: white;
+    padding: 16px;
+    border-radius: 8px;
