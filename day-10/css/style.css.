@@ -26,3 +26,7 @@ video {
     background-color: white;
     padding: 16px;
     border-radius: 8px;
+
+#main-title {
+text-transform: uppercase;
+}
