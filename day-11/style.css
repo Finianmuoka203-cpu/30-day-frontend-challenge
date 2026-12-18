@@ -9,3 +9,15 @@ h1 {
 #title {
   color: red;
 }
+
+
+/*
+My five specificity calculations:
+
+#profile .card h2 = 0,1,1,1
+nav ul li a = 0,0,0,4
+#contact .form .input = 0,1,2,0
+header#top nav.menu a = 0,1,1,3
+#footer .social-links li.active = 0,1,2,1
+*/
+
