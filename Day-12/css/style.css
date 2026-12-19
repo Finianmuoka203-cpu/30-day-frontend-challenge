@@ -30,9 +30,10 @@ video {
     text-decoration: none;
   }
 
-    .card {
-    background-color: white;
-    padding: 16px;
+ .card {
+    background-color: #FFFFFF;
+    color: #1A1A1A;
+    padding: 20px;
     border-radius: 8px;
     }
 
