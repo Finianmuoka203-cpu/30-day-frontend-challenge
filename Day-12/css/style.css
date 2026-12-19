@@ -65,4 +65,9 @@ section {
 }
 
 .hero {
-  background-image: linear-gradient(135deg,
+  background-image: linear-gradient(135deg, #0B2A6B, #0D9488);
+  background-size: cover;
+  background-position: center;
+  color: #FFFFFF;
+  padding: 40px 20px;
+}
