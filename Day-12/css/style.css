@@ -39,7 +39,10 @@ text-transform: uppercase;
 }
 
 h1, h2, h3 {
-color: #0b2a6b;
+    font-family: "Poppins", Sans-serif;
+    color: #0B2A6B;
+    font-weight: 700;
+    line-height: 1.3;
 }
 
 nav a {
