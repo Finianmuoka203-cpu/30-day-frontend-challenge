@@ -57,3 +57,9 @@ nav a {
     font-weight: 600;
     text-decoration: none;
 }
+
+section {
+  background-color: #FFFFFF;
+  padding: 20px;
+  margin-bottom: 20px;
+}
