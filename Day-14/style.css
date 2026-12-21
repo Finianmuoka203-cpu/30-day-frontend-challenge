@@ -1,1 +1,39 @@
+/*Basic page styling*/
+* {
+    box-sizing: border-box;
+}
 
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #F4F7FB;
+  color: #1A1A1A;
+}
+
+/* Navigation */
+.navbar {
+  background-color: #0B2A6B;
+  padding: 15px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-right: 20px;
+}
+
+/* Hero section */
+.hero {
+  background-color: #0D9488;
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+/* Content section */
+section {
+  background-color: white;
+  padding: 30px;
+  margin: 20px;
+  
