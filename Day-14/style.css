@@ -58,7 +58,9 @@ section {
     border-radius: 50px;
 }
 
-    
+.card {
+    position: static;
+}
 
 
   
