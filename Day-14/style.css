@@ -54,6 +54,9 @@ section {
 
 /* Back-to-top link */
 .back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
    background-color: #0B2A6B;
     color: white;
     text-decoration: none;
