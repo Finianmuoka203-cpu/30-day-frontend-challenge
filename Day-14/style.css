@@ -36,4 +36,29 @@ section {
   background-color: white;
   padding: 30px;
   margin: 20px;
+  border-radius: 10px;
+  min-height: 250px;
+}
+
+/* Practice card */
+.card {
+    background-color: #E8EEF8;
+    padding: 30px;
+    border: 1px solid #C5D0E3;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+/* Back-to-top link */
+.back-to-top {
+   background-color: #0B2A6B;
+    color: white;
+    text-decoration: none;
+    padding: 12px 16px;
+    border-radius: 50px;
+}
+
+    
+
+
   
