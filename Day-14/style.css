@@ -13,6 +13,9 @@ body {
 
 /* Navigation */
 .navbar {
+  position: stick;
+  top: 0;
+  z-index: 100;
   background-color: #0B2A6B;
   padding: 15px;
 }
