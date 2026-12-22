@@ -81,3 +81,22 @@ section {
     text-decoration: none;
 }
 
+
+.service-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    flex: 1 1 250px;
+    background-color: #E8EEF8;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.service-card h3 {
+    color: #0B2A6B;
+}
+
+
