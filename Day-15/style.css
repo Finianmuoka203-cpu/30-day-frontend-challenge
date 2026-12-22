@@ -10,7 +10,11 @@ body {
     color: #1A1A1A;
 }
 
-header {
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh;
     background-color: #0B2A6B;
     color: white;
     padding: 30px;
