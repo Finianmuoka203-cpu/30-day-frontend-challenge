@@ -27,7 +27,7 @@ section {
 .flex-container {
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: space-between;
     background-color: #E8EEF8;
     padding: 15px;
 }
