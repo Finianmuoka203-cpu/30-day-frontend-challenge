@@ -74,5 +74,21 @@ section {
     right: 10px;
 }
 
+/*overlapping boxes*/
+.overlap-box {
+    width: 160px;
+    padding: 20px;
+    color: white;
+    position: relative;
+}
 
+.blue-box {
+    background-color: #0B2A6B;
+}
+
+.orange-box {
+    background-color: #D97706;
+    margin-top: -25px;
+    margin-left: 60px;
+}
   
