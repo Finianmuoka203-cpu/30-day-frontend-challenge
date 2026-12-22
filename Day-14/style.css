@@ -91,4 +91,12 @@ section {
     margin-top: -25px;
     margin-left: 60px;
 }
+
+.blue-box {
+    z-index: 2;
+}
+
+.orange-box {
+    z-index: 1;
+}
   
