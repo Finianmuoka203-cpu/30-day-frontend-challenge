@@ -84,3 +84,9 @@ section {
   max-width: 100%;
   height: auto;
 }
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
