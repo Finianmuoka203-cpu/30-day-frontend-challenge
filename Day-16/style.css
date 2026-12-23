@@ -35,3 +35,41 @@ main {
 .gallery .featured {
   grid-column: span 2;
 }
+
+
+.page-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-areas:
+        "header header"
+        "main aside"
+        "footer footer";
+    gap: 10px;
+}
+
+.layout-header {
+    grid-area: header;
+    background-color: #0B2A6B;
+}
+
+.layout-main {
+    grid-area: main;
+    background-color: #0D9488;
+}
+
+.layout-aside {
+    grid-area: aside;
+    background-color: #D97706;
+}
+
+.layout-footer {
+    grid-area: footer;
+    background-color: #7C3AED;
+}
+
+.page-layout > * {
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
