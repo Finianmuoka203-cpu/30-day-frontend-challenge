@@ -73,3 +73,9 @@ main {
     text-align: center;
 }
 
+@media (max-width: 480px) {
+  .gallery .featured {
+    grid-column: span 1;
+  }
+}
+
