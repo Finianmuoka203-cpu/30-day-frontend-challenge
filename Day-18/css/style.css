@@ -5,7 +5,12 @@
 :root {
   --primary: #0B2A6B;
   --accent: #0D9488;
-  --text: #1A1A1A
+  --text: #1A1A1A;
+  --bg: #F4F7FB;
+  --surface: #FFFFFF;
+  --font-body: "Lato", sans-serif;
+  --font-heading: "Poppings", sans-serif;
+}
 
 body {
   font-family: "Lato", sans-serif;
