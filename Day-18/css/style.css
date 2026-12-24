@@ -62,8 +62,8 @@ video {
 }
 
 h1, h2, h3 {
-    font-family: "Poppins", sans-serif;
-    color: #0B2A6B;
+    font-family: var(--font-heading);
+    color: var(--primary);
     font-weight: 700;
     line-height: 1.3;
 }
