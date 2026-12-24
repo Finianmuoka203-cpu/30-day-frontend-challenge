@@ -105,7 +105,7 @@ section {
   position: fixed;
   bottom: 20px;
   right: 20px;
-  background-color: var(--primar);
+  background-color: var(--primary);
   color: white;
   text-decoration: none;
   padding: 12px 16px;
