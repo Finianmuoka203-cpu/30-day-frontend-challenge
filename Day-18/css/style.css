@@ -69,8 +69,8 @@ h1, h2, h3 {
 }
 
 nav a {
-    color: #0B2A6B;
-    font-family: "Poppins", sans-serif;
+    color: var(--primary);
+    font-family: var(--font-heading);
     font-weight: 600;
     text-decoration: none;
 }
