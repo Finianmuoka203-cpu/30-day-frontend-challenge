@@ -47,6 +47,10 @@ video {
     text-decoration: none;
   }
 
+  a:hover {
+    color: var(--primary);
+  }
+
  .card {
     background-color: var(--surface);
     color: var(--text);
