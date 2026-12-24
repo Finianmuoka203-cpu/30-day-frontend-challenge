@@ -140,6 +140,12 @@ section {
   transition: background-color 0.3s ease, transform 0.3s ease;
 }
 
+.back-to-top:hover {
+  background-color: var(--accent);
+  color: white;
+  transform: translateY(-2px);
+}
+
 .gallery {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
