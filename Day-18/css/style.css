@@ -2,6 +2,11 @@
   box-sizing: border-box;
 }
 
+:root {
+  --primary: #0B2A6B;
+  --accent: #0D9488;
+  --text: #1A1A
+
 body {
   font-family: "Lato", sans-serif;
   font-size: 1rem;
