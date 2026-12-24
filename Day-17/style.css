@@ -112,3 +112,23 @@ img {
   color: white;
   text-decoration: none;
 }
+
+/* Tablet layout */
+@media (min-width: 768px) {
+  .navbar {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .navbar h2 {
+    margin: 0;
+  }
+
+  .navbar ul {
+    flex-direction: row;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
