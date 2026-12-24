@@ -132,6 +132,14 @@ img {
   .gallery {
     grid-template-columns: repeat(2, 1fr);
   }
+
+  .page-layout {
+    grid-template-columns: 2fr 1fr;
+    grid-template-areas:
+      "header header"
+      "main aside"
+      "footer footer"
+  }
 }
 
  /* Desktop layout */
