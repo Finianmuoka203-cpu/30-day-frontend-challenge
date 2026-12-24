@@ -105,8 +105,8 @@ section {
   position: fixed;
   bottom: 20px;
   right: 20px;
-  background-color: #0B2A6B;
-  color: #FFFFFF;
+  background-color: var(--primar);
+  color: white;
   text-decoration: none;
   padding: 12px 16px;
   border-radius: 50px;
