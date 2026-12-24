@@ -76,7 +76,7 @@ nav a {
 }
 
 section {
-  background-color: #FFFFFF;
+  background-color: var(--surface);
   padding: 20px;
   margin-bottom: 20px;
 }
