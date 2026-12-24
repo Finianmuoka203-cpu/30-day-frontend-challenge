@@ -34,7 +34,7 @@ video {
 }
 
   h1 {
-    color: #0b2a6b;
+    color: var(--primary);
   }
 
   p {
