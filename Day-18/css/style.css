@@ -48,8 +48,8 @@ video {
   }
 
  .card {
-    background-color: #FFFFFF;
-    color: #1A1A1A;
+    background-color: var(--surface);
+    color: var(--text);
     padding: 20px;
     border-radius: 8px;
     }
