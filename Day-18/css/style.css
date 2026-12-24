@@ -42,7 +42,7 @@ video {
   }
 
   a {
-    color: #0D9488;
+    color: var(--accent);
     font-weight: 600;
     text-decoration: none;
   }
