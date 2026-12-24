@@ -41,9 +41,10 @@ main {
     display: grid;
     grid-template-columns: 2fr 1fr;
     grid-template-areas:
-        "header header"
-        "main aside"
-        "footer footer";
+        "header"
+        "main"
+        "aside"
+        "footer";
     gap: 10px;
 }
 
