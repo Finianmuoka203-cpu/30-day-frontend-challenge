@@ -1,1 +1,53 @@
+/* =========================
+   FINI-TECH CSS FOUNDATION
+========================= */
 
+:root {
+  --primary: #11152B;
+  --secondary: #695CFF;
+  --accent: #FF7043;
+  --background: #F5F6FF;
+  --surface: #FFFFFF;
+  --text: #25263A;
+  --muted: #77798C;
+
+  --font-body: "DM Sans", sans-serif;
+  --font-heading: "Space Grotesk", sans-serif;
+}
+
+/* Reset */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* General page styling */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--background);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  line-height: 1.2;
+}
+
+a {
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
