@@ -111,7 +111,7 @@ section {
   background-image: linear-gradient(135deg, var(--primary), var(--accent));
   background-size: cover;
   background-position: center;
-  color: #FFFFFF;
+  color: var(--surface);
   padding: 40px 20px;
 }
 
