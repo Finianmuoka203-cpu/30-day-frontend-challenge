@@ -142,7 +142,7 @@ section {
 
 .back-to-top:hover {
   background-color: var(--accent);
-  color: white;
+  color: var(--surface);
   transform: translateY(-2px);
 }
 
