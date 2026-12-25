@@ -132,7 +132,7 @@ section {
   bottom: 20px;
   right: 20px;
   background-color: var(--primary);
-  color: white;
+  color: var(--surface);
   text-decoration: none;
   padding: 12px 16px;
   border-radius: 50px;
