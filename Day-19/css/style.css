@@ -338,4 +338,26 @@ img {
 }
 
 
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+  background-color: var(--primary);
+  color: var(--surface);
+  padding: 35px 20px;
+  text-align: center;
+}
+
+.footer p {
+  margin: 8px 0;
+}
+
+.footer p:last-child {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 0.9rem;
+}
+
+
+
 
