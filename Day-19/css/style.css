@@ -282,4 +282,60 @@ img {
 }
 
 
+/* =========================
+   CONTACT SECTION
+========================= */
+
+.contact {
+  background-color: var(--background);
+}
+
+.contact-form {
+  width: min(100%, 650px);
+  margin: 0 auto;
+  padding: 35px;
+  background-color: var(--surface);
+  border-radius: 14px;
+  box-shadow: 0 8px 30px rgba(17, 21, 43, 0.07);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contact-form label {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #D9DAE5;
+  border-radius: 8px;
+  background-color: var(--background);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: var(--secondary);
+  box-shadow: 0 0 0 3px rgba(105, 92, 255, 0.15);
+}
+
+.contact-form textarea {
+  resize: vertical;
+  min-height: 140px;
+}
+
+.contact-form .btn {
+  align-self: flex-start;
+  margin-top: 12px;
+}
+
+
 
