@@ -252,3 +252,34 @@ img {
 }
 
 
+/* =========================
+   GALLERY SECTION
+========================= */
+
+.gallery {
+  background-color: var(--surface);
+}
+
+.gallery-grid {
+  width: min(100%, 1100px);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 25px rgba(17, 21, 43, 0.15);
+}
+
+
+
