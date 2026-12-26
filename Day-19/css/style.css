@@ -208,4 +208,47 @@ img {
 }
 
 
+/* =========================
+   SERVICES SECTION
+========================= */
+
+.services {
+  background-color: var(--background);
+}
+
+.service-container {
+  width: min(100%, 1100px);
+  margin: 0 auto;
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.service-card {
+  flex: 1 1 280px;
+  padding: 35px 25px;
+  background-color: var(--surface);
+  border: 1px solid rgba(17, 21, 43, 0.08);
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(17, 21, 43, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card h3 {
+  color: var(--primary);
+  font-size: 1.35rem;
+  margin-bottom: 15px;
+}
+
+.service-card p {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 28px rgba(17, 21, 43, 0.12);
+}
+
 
