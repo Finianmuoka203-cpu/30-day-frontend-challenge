@@ -66,9 +66,14 @@ if (voterAgeInput === null || voterAgeInput.trim() === "") {
 
 // Grade Program
 
-const score = Number(prompt("Enter your score:"));
+const scoreInput = prompt("Enter your score:");
+const score = Number(scoreInput);
 
-if (score >= 70) {
+if (scoreInput === null || scoreInput.trim() === "") {
+    console.log("Please enter your score.");
+} else if (!Number.isFinite(score) || score < 0 || score > 100) {
+    console.log("Please enter a valid score between 0 and 100.");
+} else if (score >= 70) {
     console.log("Grade A");
 } else if (score >= 60) {
     console.log("Grade B");
