@@ -19,3 +19,14 @@ console.log(number);
 
 number++;
 console.log(number);
+
+// Comparison Operators
+
+let age = 18;
+
+console.log(age > 18);
+console.log(age < 18);
+console.log(age >= 18);
+console.log(age <= 18);
+console.log(age === 18);
+console.log(age !== 18);
