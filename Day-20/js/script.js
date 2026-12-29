@@ -26,3 +26,23 @@ console.log(typeof isLearningJavaScript);
 const message = `My name is ${name}, and I am ${age} years old.`;
 
 console.log(message);
+
+
+// Change the value of age
+age = age + 1;
+
+console.log("Next year, I will be " + age + " years old.");
+
+// Basic mathematical operations
+const addition = 10 + 5;
+const subtraction = 10 - 5;
+const multiplication = 10 * 5;
+const division = 10 / 5;
+const remainder = 10 % 3;
+
+console.log(addition);
+console.log(subtraction);
+console.log(multiplication);
+console.log(division);
+console.log(remainder);
+
