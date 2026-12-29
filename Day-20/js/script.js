@@ -11,3 +11,13 @@ let age = 28;
 
 console.log(name);
 console.log(age);
+
+
+const city = "Onitsha";
+const yearsOfExperience = 3;
+const isLearningJavaScript = true;
+
+// Check the data types
+console.log(typeof city);
+console.log(typeof yearsOfExperience);
+console.log(typeof isLearningJavaScript);
