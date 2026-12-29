@@ -53,3 +53,9 @@ This is a multi-line comment.
 It can span several lines.
 */
 
+// Calculate an approximate year of birth
+const currentYear = 2026;
+const birthYear = currentYear - age;
+
+console.log(`My approximate year of birth is ${birthYear}.`);
+
