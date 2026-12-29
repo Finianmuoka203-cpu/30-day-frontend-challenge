@@ -30,3 +30,21 @@ console.log(age >= 18);
 console.log(age <= 18);
 console.log(age === 18);
 console.log(age !== 18);
+
+// Logical Operators
+
+// AND (&&)
+let username = "Finian";
+let password = "12345";
+
+console.log(username === "Finian" && password === "12345");
+
+// OR (||)
+let day = "Saturday";
+
+console.log(day === "Saturday" || day === "Sunday");
+
+// NOT (!)
+let isRaining = true;
+
+console.log(!isRaining);
