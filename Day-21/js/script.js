@@ -51,9 +51,14 @@ console.log(!isRaining);
 
 // Voting Eligibility Checker
 
-const voterAge = Number(prompt("Enter your age:"));
+const voterAgeInput = prompt("Enter your age:");
+const voterAge = Number(voterAgeInput);
 
-if (voterAge >= 18) {
+if (voterAgeInput === null || voterAgeInput.trim() === "") {
+    console.log("Please enter your age.");
+} else if (!Number.isFinite(voterAge) || voterAge < 0) {
+    console.log("Please enter a valid age.");
+} else if (voterAge >= 18) {
     console.log("You can vote.");
 } else {
     console.log("You are too young to vote.");
