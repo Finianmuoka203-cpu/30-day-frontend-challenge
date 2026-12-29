@@ -48,3 +48,13 @@ console.log(day === "Saturday" || day === "Sunday");
 let isRaining = true;
 
 console.log(!isRaining);
+
+// Voting Eligibility Checker
+
+const voterAge = Number(prompt("Enter your age:"));
+
+if (voterAge >= 18) {
+    console.log("You can vote.");
+} else {
+    console.log("You are too young to vote.");
+}
