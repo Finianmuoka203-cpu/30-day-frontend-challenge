@@ -46,3 +46,10 @@ console.log(multiplication);
 console.log(division);
 console.log(remainder);
 
+// This is a single-line comment
+
+/*
+This is a multi-line comment.
+It can span several lines.
+*/
+
