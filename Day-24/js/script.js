@@ -40,3 +40,18 @@ heading.classList.remove("highlight");
 image.setAttribute("src", "https://placehold.co/300x200/2563eb/ffffff?text=JavaScript+Changed+Me");
 
 image.setAttribute("alt", "An image changed using JavaScript");
+
+// Creating a New HTML Element
+
+const newItem = document.createElement("li");
+
+newItem.textContent = "I was created using JavaScript!";
+
+list.appendChild(newItem);
+
+// Mood Changer
+
+heading.textContent = "Today is a Great Day!";
+document.body.style.backgroundColor = "#dbeafe";
+
+button.textContent = "Mood Changed!";
