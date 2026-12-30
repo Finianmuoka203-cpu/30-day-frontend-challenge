@@ -1,3 +1,9 @@
-// Day 22: Loops and Arrays
+// Arrays
 
-console.log("Day 22 JavaScript is working!");
+const hobbies = ["reading", "football", "coding", "music", "gaming"];
+
+console.log(hobbies);
+
+console.log(hobbies[0]);
+
+console.log(hobbies.length);
