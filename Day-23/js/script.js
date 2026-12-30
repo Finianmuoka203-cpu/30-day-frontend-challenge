@@ -1,7 +1,5 @@
 // Greeting Function
 
-// Greeting Function
-
 function greet(name = "friend") {
     console.log("Hello, " + name + "!");
 }
