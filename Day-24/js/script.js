@@ -34,3 +34,9 @@ paragraph.classList.toggle("mood");
 // Removing a CSS Class
 
 heading.classList.remove("highlight");
+
+// Changing an HTML Attribute
+
+image.setAttribute("src", "https://placehold.co/300x200/2563eb/ffffff?text=JavaScript+Changed+Me");
+
+image.setAttribute("alt", "An image changed using JavaScript");
