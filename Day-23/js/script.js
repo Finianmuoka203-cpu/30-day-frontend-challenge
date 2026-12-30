@@ -51,3 +51,5 @@ function showMessage() {
 }
 
 showMessage();
+
+console.log(message);
