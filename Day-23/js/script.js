@@ -41,3 +41,13 @@ if (adultStatus) {
 } else {
     console.log("You are not an adult.");
 }
+
+// Function Scope
+
+function showMessage() {
+    const message = "This variable lives inside the function.";
+
+    console.log(message);
+}
+
+showMessage();
