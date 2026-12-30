@@ -11,3 +11,26 @@ console.log(paragraph);
 console.log(button);
 console.log(list);
 console.log(image);
+
+// Changing HTML Text
+
+heading.textContent = "JavaScript Changed This Heading!";
+paragraph.textContent = "I am now controlling HTML with JavaScript.";
+
+// Changing CSS Styles with JavaScript
+
+heading.style.color = "red";
+heading.style.fontSize = "36px";
+paragraph.style.fontWeight = "bold";
+
+// Adding a CSS Class
+
+heading.classList.add("highlight");
+
+// Toggling a CSS Class
+
+paragraph.classList.toggle("mood");
+
+// Removing a CSS Class
+
+heading.classList.remove("highlight");
