@@ -1,1 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #1a1a1a;
+    padding: 20px;
+}
 
+h1 {
+    color: #2563eb;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.highlight {
+    background-color: yellow;
+    color: black;
+    padding: 5px;
+}
+
+.mood {
+    background-color: #dbeafe;
+}
