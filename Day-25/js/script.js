@@ -31,3 +31,25 @@ function subtractOne() {
 // Listen for Subtract Button Click
 
 subtractButton.addEventListener("click", subtractOne);
+
+// Reset Button Function
+
+function resetCount() {
+    count = 0;
+    display.textContent = count;
+}
+
+// Listen for Reset Button Click
+
+resetButton.addEventListener("click", resetCount);
+
+// Selecting the Name Input and Preview
+
+const nameInput = document.querySelector("#live-name");
+const preview = document.querySelector("#preview");
+
+// Listen for Typing
+
+nameInput.addEventListener("input", function() {
+    preview.textContent = "Hello, " + nameInput.value + "!";
+});
