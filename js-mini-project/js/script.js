@@ -1,0 +1,50 @@
+// Football Quiz Questions
+
+const questions = [
+    {
+        question: "Which country won the 2022 FIFA World Cup?",
+        options: ["France", "Argentina", "Brazil", "Germany"],
+        correctAnswer: 1
+    },
+    {
+        question: "Which country has won the most FIFA World Cups?",
+        options: ["Germany", "Italy", "Brazil", "Argentina"],
+        correctAnswer: 2
+    },
+    {
+        question: "Which country does Cristiano Ronaldo represent?",
+        options: ["Spain", "Portugal", "Brazil", "France"],
+        correctAnswer: 1
+    },
+    {
+        question: "Which country hosted the first FIFA World Cup?",
+        options: ["Brazil", "Italy", "Uruguay", "England"],
+        correctAnswer: 2
+    },
+    {
+        question: "How many players does one football team have on the pitch?",
+        options: ["9", "10", "11", "12"],
+        correctAnswer: 2
+    }
+];
+
+// Quiz Variables
+
+let currentQuestionIndex = 0;
+let score = 0;
+let selectedAnswer = null;
+
+// Selecting HTML Elements
+
+const questionElement = document.querySelector("#question");
+const questionNumber = document.querySelector("#question-number");
+const scoreElement = document.querySelector("#score");
+const answerOptions = document.querySelector("#answer-options");
+const quizForm = document.querySelector("#quiz-form");
+const feedback = document.querySelector("#feedback");
+const progress = document.querySelector("#progress");
+
+const submitButton = document.querySelector("#submit-button");
+const nextButton = document.querySelector("#next-button");
+const resultElement = document.querySelector("#result");
+const restartButton = document.querySelector("#restart-button");
