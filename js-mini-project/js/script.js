@@ -151,3 +151,19 @@ function calculateResult(finalScore) {
         return "Keep practising! You can do better.";
     }
 }
+
+// Move to the Next Question
+
+function nextQuestion() {
+    currentQuestionIndex++;
+
+    if (currentQuestionIndex < questions.length) {
+        displayQuestion();
+    } else {
+        showResults();
+    }
+}
+
+// Listen for Next Button Click
+
+nextButton.addEventListener("click", nextQuestion);
