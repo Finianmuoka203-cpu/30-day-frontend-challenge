@@ -20,3 +20,14 @@ function addOne() {
 // Listen for Add Button Click
 
 addButton.addEventListener("click", addOne);
+
+// Subtract Button Function
+
+function subtractOne() {
+    count--;
+    display.textContent = count;
+}
+
+// Listen for Subtract Button Click
+
+subtractButton.addEventListener("click", subtractOne);
