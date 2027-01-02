@@ -9,3 +9,14 @@ const resetButton = document.querySelector("#resetButton");
 // Counter Variable
 
 let count = 0;
+
+// Add Button Function
+
+function addOne() {
+    count++;
+    display.textContent = count;
+}
+
+// Listen for Add Button Click
+
+addButton.addEventListener("click", addOne);
