@@ -1,1 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Football Knowledge Quiz</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
 
+    <main class="quiz-container">
+
+        <header>
+            <h1>Football Quiz</h1>
+            <p>Test Your Football Knowledge</p>
+        </header>
+
+        <section class="quiz-info">
+            <p id="question-number">Question 1 of 5</p>
+            <p id="score">Score: 0</p>
+        </section>
+
+        <div class="progress-bar">
+            <div id="progress"></div>
+        </div>
+
+        <h2 id="question">Your question will appear here.</h2>
+
+        <form id="quiz-form">
+
+            <div id="answer-options">
+                <!-- JavaScript will add answer options here -->
+            </div>
+
+            <p id="feedback"></p>
+
+            <button type="submit" id="submit-button">
+                Check Answer
+            </button>
+
+        </form>
+
+        <button type="button" id="next-button" hidden>
+            Next Question
+        </button>
+
+        <div id="result" hidden></div>
+
+        <button type="button" id="restart-button" hidden>
+            Restart Quiz
+        </button>
+
+    </main>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
