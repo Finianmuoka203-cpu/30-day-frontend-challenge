@@ -53,3 +53,9 @@ const preview = document.querySelector("#preview");
 nameInput.addEventListener("input", function() {
     preview.textContent = "Hello, " + nameInput.value + "!";
 });
+
+// Selecting the Sign-Up Form Elements
+
+const form = document.querySelector("form");
+const emailInput = document.querySelector('input[name="email"]');
+const message = document.querySelector("#message");
