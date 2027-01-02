@@ -48,3 +48,55 @@ const submitButton = document.querySelector("#submit-button");
 const nextButton = document.querySelector("#next-button");
 const resultElement = document.querySelector("#result");
 const restartButton = document.querySelector("#restart-button");
+
+// Display a Question
+
+function displayQuestion() {
+    const currentQuestion = questions[currentQuestionIndex];
+
+    questionElement.textContent = currentQuestion.question;
+
+    questionNumber.textContent =
+        "Question " + (currentQuestionIndex + 1) + " of " + questions.length;
+
+    scoreElement.textContent = "Score: " + score;
+
+    answerOptions.innerHTML = "";
+
+    selectedAnswer = null;
+    feedback.textContent = "";
+    feedback.className = "";
+
+    submitButton.disabled = false;
+    nextButton.hidden = true;
+
+    // Create Answer Buttons
+
+    for (let i = 0; i < currentQuestion.options.length; i++) {
+        const answerButton = document.createElement("button");
+
+        answerButton.type = "button";
+        answerButton.className = "answer-option";
+        answerButton.textContent = currentQuestion.options[i];
+
+        answerButton.addEventListener("click", function() {
+            selectedAnswer = i;
+
+            const allOptions =
+                answerOptions.querySelectorAll(".answer-option");
+
+            allOptions.forEach(function(option) {
+                option.classList.remove("selected");
+            });
+
+            answerButton.classList.add("selected");
+        });
+
+        answerOptions.appendChild(answerButton);
+    }
+
+    // Update Progress Bar
+
+    progress.style.width =
+        (currentQuestionIndex / questions.length) * 100 + "%";
+}
