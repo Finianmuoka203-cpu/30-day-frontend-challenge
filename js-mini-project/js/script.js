@@ -52,7 +52,7 @@ const restartButton = document.querySelector("#restart-button");
 // Display a Question
 
 function displayQuestion() {
-    const currentQuestion = questions[currentQuestionIndex];
+    const currentQuestion = getQuestions[currentQuestionIndex];
 
     questionElement.textContent = currentQuestion.question;
 
@@ -133,3 +133,21 @@ function checkAnswer(event) {
 // Listen for Form Submission
 
 quizForm.addEventListener("submit", checkAnswer);
+
+// Get a Question by Its Position
+
+function getQuestion(index) {
+    return questions[index];
+}
+
+// Calculate the Final Result
+
+function calculateResult(finalScore) {
+    if (finalScore === 5) {
+        return "Outstanding! You are a football expert!";
+    } else if (finalScore >= 3) {
+        return "Great job! You know your football.";
+    } else {
+        return "Keep practising! You can do better.";
+    }
+}
