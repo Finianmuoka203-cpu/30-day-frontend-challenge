@@ -100,3 +100,36 @@ function displayQuestion() {
     progress.style.width =
         (currentQuestionIndex / questions.length) * 100 + "%";
 }
+
+// Check the Selected Answer
+
+function checkAnswer(event) {
+    event.preventDefault();
+
+    if (selectedAnswer === null) {
+        feedback.textContent = "Please select an answer first.";
+        feedback.className = "error";
+        return;
+    }
+
+    const correctAnswer = questions[currentQuestionIndex].correctAnswer;
+
+    if (selectedAnswer === correctAnswer) {
+        score++;
+
+        feedback.textContent = "Correct! Well done!";
+        feedback.className = "success";
+    } else {
+        feedback.textContent = "Incorrect! Try the next question.";
+        feedback.className = "error";
+    }
+
+    scoreElement.textContent = "Score: " + score;
+
+    submitButton.disabled = true;
+    nextButton.hidden = false;
+}
+
+// Listen for Form Submission
+
+quizForm.addEventListener("submit", checkAnswer);
